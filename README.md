@@ -12,7 +12,7 @@ Simple LED blinking project using ESP32 and Embedded C.
 ![Circuit](led.png.png)
 
 ## Simulation
-Wokwi link: <unga link inga paste pannunga>
+Wokwi link:https://wokwi.com/projects/437970835027429377
 
 ## How to run
 Open the Wokwi link and click the Start Simulation button.
